@@ -1,0 +1,27 @@
+    "project_number": "723992025799",
+    "project_id": "gull-app",
+    "storage_bucket": "gull-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:723992025799:android:877b6796992f7b82e27ce2",
+        "android_client_info": {
+          "package_name": "com.example.gulltest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbICBPxzkVT0LzFSXJkyKx9WIPUwR9Kfk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
